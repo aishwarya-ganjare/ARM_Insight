@@ -1,0 +1,208 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- site metas -->
+    <title>About | ARM-Insight</title>
+    <meta name="keywords" content="Association Rule Mining, Apriori, FP-Growth, Data Mining, ARM-Insight">
+    <meta name="description" content="Learn more about ARM-Insight, our algorithms, and our mission in data mining.">
+    <meta name="author" content="">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" type="text/css" href="{% static 'css/bootstrap.min.css' %}">
+    <!-- style css -->
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+    <!-- Responsive-->
+    <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    <!-- fevicon -->
+    <link rel="icon" href="{% static 'images/fevicon.png' %}" type="image/gif" />
+    <!-- Scrollbar Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/jquery.mCustomScrollbar.min.css' %}">
+    <!-- owl stylesheets -->
+    <link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+</head>
+
+<body>
+    <!-- header section start -->
+    <!-- header section start -->
+    <div class="header_section">
+      <div class="container">
+          <div class="row">
+              <div class="col-sm-12 col-lg-3">
+                  <div class="logo" style="width: 229px; height: 81px; display: flex; align-items: center; justify-content: center; background:rgb(255, 255, 255); border-radius: 6px;margin-top:10px;">
+                      <a href="index.html" class="brand-name" style="display: flex; align-items: center; gap: 8px; font-size: 24px; font-weight: bold; text-decoration: none; font-family: Arial, sans-serif;">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="#4bc714" viewBox="0 0 24 24">
+                              <path d="M12 2C6.48 2 2 6.48 2 12c0 4.73 3.64 8.63 8.3 8.98.48.04.7-.21.7-.5 0-.25-.01-.91-.01-1.79-3.34.72-4.04-1.61-4.04-1.61-.44-1.11-1.07-1.4-1.07-1.4-.88-.6.07-.59.07-.59 1 .07 1.53 1.04 1.53 1.04.87 1.49 2.28 1.06 2.84.81.09-.63.34-1.06.61-1.31-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.54.12-3.2 0 0 1.01-.32 3.3 1.23a11.42 11.42 0 0 1 3-.41c1.02.01 2.05.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.89.12 3.2.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.35.3.66.89.66 1.79 0 1.29-.01 2.33-.01 2.64 0 .28.18.54.7.5C18.36 20.63 22 16.73 22 12c0-5.52-4.48-10-10-10z"/>
+                          </svg>
+                          <span>
+                              <span style="color: #4bc714;">ARM-</span><span style="color: #000;">Insight</span>
+                          </span>
+                      </a>
+                  </div>
+              </div>
+              <div class="col-sm-6">
+                  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                          <span class="navbar-toggler-icon"></span>
+                      </button>
+                      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                          <div class="navbar-nav">
+                              <a class="nav-item nav-link" href="index">Home</a>
+                              <a class="nav-item nav-link active" href="about">About</a>
+                              <a class="nav-item nav-link" href="login">Login</a>
+                              <a class="nav-item nav-link" href="register">Register</a>
+                              <a class="nav-item nav-link" href="team">Team</a>
+                          </div>
+                      </div>
+                  </nav>
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                  <div class="search_main">
+                      <button class="submit_bt"><a href="about"><span class="doctor"></span>ABOUT US</a></button>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+  <!-- header section end -->
+    <!-- header section end -->
+
+    <!-- about section start -->
+    <div class="layout_padding about_section" style="padding: 100px 0; background: #f9f9f9;">
+        <div class="container text-center">
+            <h1 class="about_taital mb-4" style="color: #222;">About <span style="color: #4bc714;">ARM-Insight</span></h1>
+            <img src="{% static 'images/about-banner.png' %}" alt="About ARM-Insight" class="img-fluid mb-4" style="max-width: 600px;">
+            <p style="font-size: 18px; color: #555; max-width: 800px; margin: 0 auto 30px; text-align: center;">
+                ARM-Insight is a web-based platform developed for performing <strong>Association Rule Mining</strong> (ARM) to extract hidden relationships and insights from transactional datasets.
+                It supports two leading algorithms, <strong>Apriori</strong> and <strong>FP-Growth</strong>, to help users derive frequent itemsets and meaningful rules.
+            </p>
+
+            <h3 style="color: #4bc714;" class="mt-5">Key Features</h3>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-3">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h5 style="color: #4bc714;">1. Easy Upload & Preprocessing</h5>
+                        <p style="font-size: 14px; color: #555;">Quickly upload your dataset and preprocess transactions for mining.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h5 style="color: #4bc714;">2. Advanced Algorithms</h5>
+                        <p style="font-size: 14px; color: #555;">Utilize Apriori & FP-Growth algorithms to extract association rules.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h5 style="color: #4bc714;">3. Insights & Metrics</h5>
+                        <p style="font-size: 14px; color: #555;">Analyze Support, Confidence, and Lift to make informed decisions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h5 style="color: #4bc714;">4. Comparative Analysis</h5>
+                        <p style="font-size: 14px; color: #555;">Compare Apriori and FP-Growth visually and statistically.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                        <h5 style="color: #4bc714;">5. Export Results</h5>
+                        <p style="font-size: 14px; color: #555;">Download rules and visualizations for reports and presentations.</p>
+                    </div>
+                </div>
+            </div>
+            
+            ...
+
+        </div>
+    </div>
+    <!-- about section end -->
+    <!-- algorithm comparison section start -->
+<div class="layout_padding" style="background: #ffffff; padding: 100px 0;">
+  <div class="container">
+      <h1 class="about_taital mb-5 text-center" style="color: #222;">Apriori vs FP-Growth <span style="color: #4bc714;">Comparison</span></h1>
+
+      <div class="row">
+          <!-- Apriori Details -->
+          <div class="col-md-6 mb-4">
+              <div style="border: 1px solid #ddd; padding: 25px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); height: 100%;">
+                  <h3 style="color: #4bc714;">Apriori Algorithm</h3>
+                  <ul style="font-size: 16px; color: #555; line-height: 1.8;">
+                      <li>🔹 Iterative process of generating frequent itemsets.</li>
+                      <li>🔹 Scans dataset multiple times (costly for large data).</li>
+                      <li>🔹 Easy to understand and implement.</li>
+                      <li>🔹 Best for smaller datasets or teaching purposes.</li>
+                  </ul>
+                  <img src="{% static 'images/ap.webp' %}" alt="Apriori Workflow" class="img-fluid mt-3 rounded">
+              </div>
+          </div>
+
+          <!-- FP-Growth Details -->
+          <div class="col-md-6 mb-4">
+              <div style="border: 1px solid #ddd; padding: 25px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); height: 100%;">
+                  <h3 style="color: #4bc714;">FP-Growth Algorithm</h3>
+                  <ul style="font-size: 16px; color: #555; line-height: 1.8;">
+                      <li>🔹 Uses FP-Tree for compressed representation of data.</li>
+                      <li>🔹 Faster and more memory-efficient than Apriori.</li>
+                      <li>🔹 Requires fewer database scans.</li>
+                      <li>🔹 Ideal for large datasets with high item frequency.</li>
+                  </ul>
+                  <img src="{% static 'images/fp.webp' %}" alt="FP-Growth Workflow" class="img-fluid mt-3 rounded">
+              </div>
+          </div>
+      </div>
+
+      <div class="text-center mt-5">
+      </div>
+  </div>
+</div>
+<!-- algorithm comparison section end -->
+<!-- vision section start -->
+<div class="layout_padding" style="background: #f0f0f0; padding: 80px 0;">
+  <div class="container">
+      <div class="row align-items-center">
+          <!-- Text Block -->
+          <div class="col-md-6">
+              <h2 style="color: #4bc714; font-weight: bold;">Our Vision</h2>
+              <p style="font-size: 16px; color: #444; line-height: 1.8; text-align: justify;">
+                  At <strong>ARM-Insight</strong>, we envision a world where data mining is seamless, accessible, and empowering for everyone — from researchers to businesses.
+                  Our mission is to simplify association rule mining using modern tools and algorithms that unlock valuable insights hidden within large datasets.
+              </p>
+              <ul style="font-size: 16px; color: #555; line-height: 1.8; list-style: none; padding: 0;">
+                  <li>✔ Democratizing data-driven decision-making</li>
+                  <li>✔ Providing intuitive and scalable mining solutions</li>
+                  <li>✔ Helping users visualize and act on hidden patterns</li>
+              </ul>
+          </div>
+          <!-- Vision Image -->
+          <div class="col-md-6 text-center">
+              <img src="{% static 'images/arm.webp' %}" alt="ARM-Insight Vision" class="img-fluid" style="max-width: 450px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+          </div>
+      </div>
+  </div>
+</div>
+<!-- vision section end -->
+<!-- footer section start -->
+<div class="layout_padding footer_section">
+  <div class="container">
+    <div class="row">
+    </div>
+  </div>
+</div>
+<!-- footer section end -->
+
+
+    <!-- Javascript files -->
+    <script src="{% static 'js/jquery.min.js' %}"></script>
+    <script src="{% static 'js/popper.min.js' %}"></script>
+    <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'js/jquery.mCustomScrollbar.concat.min.js' %}"></script>
+    <script src="{% static 'js/custom.js' %}"></script>
+</body>
+
+</html>
